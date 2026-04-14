@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn Kids – Educational Platform</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="topo">
+    <h1>🎈 Learn Kids</h1>
+    <p>Aprender brincando é muito mais divertido 🚀</p>
+</header>
+
+<div class="container">
+
+
+    <div class="bloco destaque">
+        <h2>🌟 Sobre o Projeto</h2>
+        <p>
+            Plataforma educativa que transforma o aprendizado em uma experiência divertida
+            com desafios e perguntas interativas.
+        </p>
+    </div>
+
+
+    <div class="bloco">
+        <h2>🧠 Problema Resolvido</h2>
+        <p>
+            Muitas crianças perdem o interesse em métodos tradicionais. O Learn Kids
+            torna o aprendizado mais dinâmico e envolvente.
+        </p>
+    </div>
+
+
+    <div class="bloco">
+        <h2>🏆 Benefícios</h2>
+        <ul>
+            <li>Aprendizado divertido</li>
+            <li>Maior engajamento</li>
+            <li>Fácil de usar</li>
+        </ul>
+    </div>
+
+
+    <div class="bloco quiz-box">
+        <h2>🎮 Mini Quiz</h2>
+
+        <p id="pergunta"></p>
+
+        <div class="respostas">
+            <button onclick="responder(0)" id="btn0"></button>
+            <button onclick="responder(1)" id="btn1"></button>
+            <button onclick="responder(2)" id="btn2"></button>
+        </div>
+
+        <p id="resultado"></p>
+        <p id="pontuacao"></p>
+
+        <button onclick="proximaPergunta()" class="btn">➡ Próxima</button>
+    </div>
+
+
+    <div class="bloco download">
+        <h2>⬇️ Download</h2>
+        <p>Baixe agora o Learn Kids e comece a aprender brincando!</p>
+
+        <a href="#" class="btn-download">🚀 Baixar Aplicativo</a>
+    </div>
+
+</div>
+
+<footer>
+    <p>Desenvolvido por Guilherme Adriano 💙</p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
